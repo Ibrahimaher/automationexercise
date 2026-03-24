@@ -25,5 +25,18 @@
         <artifactId>testng</artifactId>
         <version>7.10.2</version>
     </dependency>
+    <dependency>
+        <groupId>io.cucumber</groupId>
+        <artifactId>cucumber-java</artifactId>
+        <version>7.34.2</version>
+        <scope>compile</scope>
+    </dependency>
+    <!-- Source: https://mvnrepository.com/artifact/io.cucumber/cucumber-testng -->
+    <dependency>
+        <groupId>io.cucumber</groupId>
+        <artifactId>cucumber-testng</artifactId>
+        <version>7.34.1</version>
+        <scope>compile</scope>
+    </dependency>
 </dependencies>
 </project>
